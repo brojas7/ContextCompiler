@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mem_ticket_001",
+    "fecha": "2024-03-04",
+    "usuario": "jsolano",
+    "topic": "acceso_vpn",
+    "reliability": 0.8,
+    "resumen": "Usuario no podía conectar VPN desde su casa. Causa: certificado del cliente NimbusConnect expirado. Solución: reinstalar cliente VPN y volver a inscribir el dispositivo en MDM."
+  },
+  {
+    "id": "mem_ticket_002",
+    "fecha": "2024-04-18",
+    "usuario": "mrodriguez",
+    "topic": "reset_password",
+    "reliability": 0.8,
+    "resumen": "Usuario bloqueado tras 5 intentos fallidos de login. Mesa de Ayuda desbloqueó manualmente la cuenta antes de los 15 minutos porque el usuario tenía una reunión urgente."
+  },
+  {
+    "id": "mem_ticket_003",
+    "fecha": "2024-01-22",
+    "usuario": "kalvarado",
+    "topic": "impresoras",
+    "reliability": 0.7,
+    "resumen": "Impresora de sala 4B no aparecía en el portal de impresión. Causa: equipo nuevo aún no unido al dominio. Se resolvió tras unirlo al dominio y esperar sincronización de 24h."
+  },
+  {
+    "id": "mem_ticket_004",
+    "fecha": "2024-05-30",
+    "usuario": "pfallas",
+    "topic": "onboarding_equipo",
+    "reliability": 0.75,
+    "resumen": "Laptop nueva no lograba unirse al dominio durante onboarding. Se creó cuenta local temporal y se escaló a TI, quien resolvió un problema de política de grupo (GPO) desactualizada."
+  },
+  {
+    "id": "mem_ticket_005",
+    "fecha": "2024-02-09",
+    "usuario": "lchacon",
+    "topic": "respaldo_datos",
+    "reliability": 0.75,
+    "resumen": "Solicitud de restauración de carpeta borrada por error. Se restauró desde el backup incremental de la noche anterior, tiempo total de respuesta 3.5 horas."
+  }
+]

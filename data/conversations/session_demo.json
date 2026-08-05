@@ -1,0 +1,23 @@
+{
+  "session_id": "session_demo",
+  "turns": [
+    {
+      "id": "hist_001",
+      "fecha": "2024-07-01T09:00:00",
+      "rol": "usuario",
+      "texto": "Hola, olvidé mi contraseña del correo, ¿cómo la cambio?"
+    },
+    {
+      "id": "hist_002",
+      "fecha": "2024-07-01T09:00:20",
+      "rol": "asistente",
+      "texto": "Podés resetearla desde portal.nimbustech.local/password verificando tu identidad con el código enviado a tu correo alterno."
+    },
+    {
+      "id": "hist_003",
+      "fecha": "2024-07-01T09:05:00",
+      "rol": "usuario",
+      "texto": "Listo, ya la cambié. Gracias."
+    }
+  ]
+}
